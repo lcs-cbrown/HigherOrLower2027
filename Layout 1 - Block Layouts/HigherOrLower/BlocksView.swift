@@ -12,13 +12,28 @@ struct BlocksView: View {
     // MARK: - Computed properties
 
     var body: some View {
-        VStack {
+          VStack {
 
             // Build the screen here.
-            Text("Blocks")
+              HStack {
+                  Text("Top Left")
+                  Spacer()
+                  Text("Top Right")
+              }
+            
+              HStack {
+                  
+                  Rectangle()
+                      .fill(Color.teal)
 
+                  Rectangle()
+                      .fill(Color.green)
+
+              }
+             
+             
         }
-        .frame(width: 400, height: 300)
+
     }
 }
 
